@@ -80,6 +80,7 @@ body::before {
   display: flex;
   padding: 0 24px;
   overflow-x: auto;
+  overflow-y: hidden;
   scrollbar-width: none;
   border-bottom: 1px solid var(--gold-line);
 }
@@ -183,7 +184,7 @@ body::before {
   height: 96px;
   overflow: hidden;
   align-self: center;
-  margin: 0 18px 0 0;
+  margin: 0 18px 0 16px;
 }
 .p-img-wrap img {
   width: 100%;
